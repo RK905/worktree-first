@@ -1,0 +1,19 @@
+worktree-first
+
+This project contains a modified version of skills/using-git-worktrees/
+(SKILL.md) from https://github.com/obra/superpowers,
+Copyright (c) 2025 Jesse Vincent, licensed under the MIT License (see LICENSE).
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed; rewrote as a shorter, self-contained SKILL.md; merged the
+worktree and submodule detection into one command block with a single decision
+rule; folded the consent prompt into its own short step; condensed the native
+tool vs git fallback guidance; collapsed directory selection into one priority
+line; fixed the ignore check so it runs on "<dir>/" after creating the
+directory (git check-ignore can miss a "dir/" rule for a directory that does
+not exist yet) and made it a one-line check-or-commit; added handling for an
+existing branch; replaced the fixed per-language install script with
+"documented setup first, else lockfile-based install"; removed the Quick
+Reference and Common Rationalizations tables, whose points are now inline
+in the steps; removed the "announce at start" line.
